@@ -1,0 +1,17 @@
+{
+  "status":"paper_reported_not_revalidated",
+  "title":"AI-Driven Business Analytics for Early Prediction and Prevention of High-Cost Healthcare Utilization",
+  "journal":"American Journal of Economics and Business Management",
+  "year":2024,
+  "volume":7,
+  "issue":12,
+  "pages":"1830-1856",
+  "published":"2024-12-30",
+  "dataset":"Diabetes 130-US Hospitals for Years 1999-2008",
+  "paper_split":{"train_percent":70,"test_percent":30,"description":"stratified; patient-level grouping not specified","page":1839},
+  "seven_predictors":["time_in_hospital","number_inpatient","number_emergency","number_outpatient","num_medications","num_lab_procedures","number_diagnoses"],
+  "svm_reported_auroc":{"approximate":0.47,"page":1848,"figure":6,"interpretation":"near or below chance; paper incorrectly says slightly above random"},
+  "confusion_matrix":{"page":1849,"figure":7,"qualitative":"majority-negative predictions, weak positive sensitivity; no cell counts printed"},
+  "other_reported_outcomes":"Abstract mentions logistic regression, random forest and gradient boosting, but the supplied results focus on SVM and do not supply a numeric comparative table for the other models.",
+  "scope":"30-day recorded readmission proxy, not measured healthcare expenditure or prevention efficacy"
+}
